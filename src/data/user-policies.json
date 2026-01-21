@@ -1,0 +1,85 @@
+{
+  "policies": [
+    {
+      "id": 1,
+      "title": "Health Shield Plan",
+      "policy_number": "HSP-398274",
+      "policy_type": "Health Insurance",
+      "coverage_amount": "5,00,000",
+      "payment_frequency": "Monthly",
+      "users": [1]
+    },
+    {
+      "id": 2,
+      "title": "Family Care Plus",
+      "policy_number": "FCP-782341",
+      "policy_type": "Family Insurance",
+      "coverage_amount": "10,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    },
+    {
+      "id": 3,
+      "title": "Travel Safe Plan",
+      "policy_number": "TSP-552341",
+      "policy_type": "Travel Insurance",
+      "coverage_amount": "2,00,000",
+      "payment_frequency": "One Time",
+      "users": [1]
+    },
+    {
+      "id": 4,
+      "title": "Senior Health Plan",
+      "policy_number": "SHP-998231",
+      "policy_type": "Senior Citizen Insurance",
+      "coverage_amount": "6,00,000",
+      "payment_frequency": "Monthly",
+      "users": [1]
+    },
+    {
+      "id": 5,
+      "title": "Accident Guard",
+      "policy_number": "AG-663218",
+      "policy_type": "Accident Insurance",
+      "coverage_amount": "3,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    },
+    {
+      "id": 6,
+      "title": "Child Future Plan",
+      "policy_number": "CFP-441287",
+      "policy_type": "Child Insurance",
+      "coverage_amount": "15,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    },
+    {
+      "id": 7,
+      "title": "Retirement Plans",
+      "policy_number": "RP-441287",
+      "policy_type": "Retirement Insurance",
+      "coverage_amount": "15,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    },
+    {
+      "id": 8,
+      "title": "Term Life Insurance",
+      "policy_number": "TLI-441287",
+      "policy_type": "Life Insurance",
+      "coverage_amount": "15,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    },
+    {
+      "id": 9,
+      "title": "Endowment Plans",
+      "policy_number": "EP-441287",
+      "policy_type": "Savings Plan",
+      "coverage_amount": "15,00,000",
+      "payment_frequency": "Yearly",
+      "users": [1]
+    }
+  ]
+}

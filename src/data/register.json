@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Akshay Kumar",
+      "email": "akshay9533384236@gmail.com",
+      "mobile": "9533384236",
+      "hashed_password": "$2b$12$.PNdoM96YYaNVcUhCQ3jbuxGISxgIJ8/Rxca3eh7Hb3C4lJW9.xk.",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "mobile": "9533384296",
+      "hashed_password": "$2b$12$.PNdoM96YYaNVcUhCQ3jbuxGISxgIJ8/Rxca3eh7Hb3C4lJW9.xk.",
+      "role": "admin"
+    }
+  ]
+}
