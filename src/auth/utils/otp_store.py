@@ -5,7 +5,7 @@ otp_store = {}  # { email: {otp, expiry} }
 def save_otp(email, otp):
     otp_store[email] = {
         "otp": otp,
-        "expiry": time.time() + 300  # 5 mins
+        "expiry": time.time() + 900  # 5 mins
     }
 
 def verify_otp(email, otp):

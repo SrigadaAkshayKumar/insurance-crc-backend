@@ -15,7 +15,7 @@ def send_register_otp(data: RegisterOtpSchema):
     otp = str(random.randint(100000, 999999))
     otp_store[data.email] = {
         "otp": otp,
-        "expires": time.time() + 300
+        "expires": time.time() + 900
     }
     send_otp_email(data.email, otp)
     return {"message": "Registration OTP sent"}
