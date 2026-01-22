@@ -2,18 +2,18 @@
   "users": [
     {
       "id": 1,
-      "name": "Akshay Kumar",
-      "email": "akshay9533384236@gmail.com",
+      "name": "User",
+      "email": "user@gmail.com",
       "mobile": "9533384236",
-      "hashed_password": "$2b$12$.PNdoM96YYaNVcUhCQ3jbuxGISxgIJ8/Rxca3eh7Hb3C4lJW9.xk.",
+      "hashed_password": "$2b$12$UZOeU3vLOmsIclu77o1cT.uUvZU7fvtVfmmRm4FCCAcSDA7vv5B4i",
       "role": "user"
     },
     {
       "id": 2,
       "name": "Admin",
       "email": "admin@gmail.com",
-      "mobile": "9533384296",
-      "hashed_password": "$2b$12$.PNdoM96YYaNVcUhCQ3jbuxGISxgIJ8/Rxca3eh7Hb3C4lJW9.xk.",
+      "mobile": "9533384236",
+      "hashed_password": "$2b$12$aq0THwdFwSgBr/c.n91QOOarozvRqgeOtLRRn7ffqCRqNgyHOlO4W",
       "role": "admin"
     }
   ]
